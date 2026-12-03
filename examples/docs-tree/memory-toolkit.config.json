@@ -1,0 +1,18 @@
+{
+  "lineBudgets": [
+    {
+      "file": "MEMORY.md",
+      "max": 40,
+      "warnWithin": 5,
+      "hint": "move detail into memory/, do not raise the number"
+    }
+  ],
+  "requiredSections": [
+    {
+      "file": "memory/guides/operating.md",
+      "heading": "When a station goes quiet",
+      "minBodyLines": 2,
+      "mustContain": ["never reset a station remotely"]
+    }
+  ]
+}
